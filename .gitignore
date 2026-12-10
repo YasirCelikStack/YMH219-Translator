@@ -1,0 +1,28 @@
+# Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+
+# Kişisel ayarlar ve gizli bilgiler (e-posta, API anahtarı) repoya yüklenmez.
+# Uygulama ayarlarını %AppData%\YMH219-Translator altında tutar; yine de
+# proje klasörüne kopyalanırsa diye bu adlar da hariç tutulur.
+ayarlar.json
+appsettings.local.json
+*.secret.json
+
+# Uygulamanın ürettiği geçmiş ve dışa aktarma dosyaları
+gecmis.json
+ceviri_gecmisi*.txt
+ceviri_gecmisi*.csv
